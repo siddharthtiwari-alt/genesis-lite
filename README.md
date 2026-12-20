@@ -1,6 +1,6 @@
 # Genesis Lite
 
-**Anmol Tiwari** · Computer vision, rigid-body simulation and trajectory prediction
+**Siddharth Tiwari** · Computer vision, rigid-body simulation and trajectory prediction
 
 Sketch a ramp or upload a photograph. Watch a simulated disk roll alongside a small neural network’s forecast, then scrub to the largest disagreement. Runs locally on CPU.
 
